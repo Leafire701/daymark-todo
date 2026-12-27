@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>日迹 DayMark · 每日待办</title>
+    <meta name="description" content="日迹 DayMark 是一个离线优先的安卓每日待办清单：自己设置待办与日期，选择是否循环；完成后打勾，未完成打叉，并把每一天的印记留下来。">
+    <meta name="theme-color" content="#103c33">
+    <meta name="color-scheme" content="light">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="日迹">
+    <meta property="og:title" content="日迹 DayMark · 每日待办">
+    <meta property="og:description" content="打勾，打叉，都是认真生活的一天。离线可用、无账号、无广告的每日待办 PWA。">
+    <meta property="og:type" content="website">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="./assets/css/app.css">
+  </head>
+  <body>
+    <a class="visually-hidden" href="#main">跳到主要内容</a>
+    <div id="app">
+      <div class="page" aria-busy="true">
+        <p style="padding:56px 0;text-align:center;color:#486258;font-size:.92rem;letter-spacing:.08em">日迹正在翻开今天这一页…</p>
+      </div>
+    </div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+    <noscript>
+      <div style="margin:24px;padding:18px;border-radius:18px;background:#fff8e8;color:#173b33;font-family:sans-serif;line-height:1.8">
+        日迹需要启用 JavaScript 才能记录待办。请在浏览器设置中允许本页面的 JavaScript 后重新打开。
+      </div>
+    </noscript>
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>

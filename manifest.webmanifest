@@ -1,0 +1,67 @@
+{
+  "id": "./",
+  "name": "日迹 DayMark · 每日待办",
+  "short_name": "日迹",
+  "description": "打勾，打叉，都是认真生活的一天。离线可用的每日待办清单，留住每一天的印记。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f3eee2",
+  "theme_color": "#103c33",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "打开今日清单",
+      "short_name": "今日清单",
+      "description": "回到今天的日迹待办清单",
+      "url": "./",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "docs/screenshots/day.png",
+      "sizes": "860x1864",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "一天的清单：打勾、打叉、待记录"
+    },
+    {
+      "src": "docs/screenshots/history.png",
+      "sizes": "860x1864",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "足迹：按月回看每个勾和叉"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "daymark-todo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "日迹 DayMark · 离线优先的安卓每日待办 PWA：日期、循环、✓/✕ 双向记录、每日历史",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 4173",
+    "serve": "npx serve ."
+  },
+  "keywords": ["todo", "pwa", "android", "offline-first", "todo-list", "daily-tracker", "vanilla-js"],
+  "engines": {
+    "node": ">=18"
+  }
+}
